@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tan Chun Hong - Biodata</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/biodata.css" />
+    <link rel="stylesheet" href="css/heading_and_global.css" />
+    <!--Header Style-->
+
+    <style>
+      .biodata-container {
+        max-width: 1000px;
+        margin: 40px auto;
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(15px);
+        padding: 60px;
+        border-radius: 30px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        font-family: "Lato", sans-serif;
+      }
+
+      .biodata-container h2,
+      .biodata-container h3 {
+        font-family: "Urbanist", sans-serif;
+        color: #1e293b;
+        margin-bottom: 25px;
+      }
+
+      .biodata-container h2 {
+        font-size: 42px;
+        text-align: center;
+        margin-bottom: 50px;
+        color: #214b98;
+      }
+      .biodata-container h3 {
+        font-size: 28px;
+        border-left: 6px solid #214b98;
+        padding-left: 15px;
+        margin-top: 50px;
+      }
+
+      .bio-intro {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        margin-bottom: 60px;
+      }
+
+      .profile-img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid white;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .intro-text {
+        flex: 1;
+        font-size: 19px;
+        line-height: 1.8;
+        color: #334155;
+      }
+
+      .biodata-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+      }
+
+      .biodata-table th,
+      .biodata-table td {
+        padding: 20px 25px;
+        text-align: left;
+        border-bottom: 1px solid #f1f5f9;
+        font-size: 18px;
+        color: #334155;
+      }
+
+      .biodata-table th {
+        background-color: #214b98;
+        color: white;
+        font-family: "Urbanist", sans-serif;
+      }
+
+      .styled-list {
+        list-style: none;
+        margin-top: 25px;
+        padding-left: 0;
+      }
+
+      .styled-list li {
+        background: white;
+        margin-bottom: 15px;
+        padding: 20px;
+        border-radius: 15px;
+        font-size: 18px;
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        color: #334155;
+      }
+
+      .styled-list li strong {
+        color: #214b98;
+        min-width: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-bar">
+      <span>SMT10503: Web Design and Development</span>
+      <a href="https://github.com/Tan18098" target="_blank">My GitHub</a>
+    </div>
+
+    <header>
+      <div class="main-nav">
+        <div class="logo">
+          <a href="index.html">
+            <h1>CHUN <span>HONG</span></h1>
+          </a>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="lifestyle.html">LIFESTYLE</a></li>
+
+            <li class="dropdown">
+              <a href="idol.html"
+                >MY IDOL
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="idol.html?idol=kun">KUN (蔡徐坤)</a></li>
+                <li><a href="idol.html?idol=max">Max Verstappen</a></li>
+                <li><a href="idol.html?idol=marquez">Marc Márquez</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a href="music.html"
+                >MUSIC
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="music.html?video=sad">Sad Vibes</a></li>
+                <li><a href="music.html?video=energy">Energy Hype</a></li>
+                <li><a href="music.html?video=fav">My Favorites</a></li>
+              </ul>
+            </li>
+
+            <li><a href="future_goal.html">FUTURE GOAL</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="biodata-container">
+      <h2>Personal Biodata</h2>
+
+      <div class="bio-intro">
+        <img src="images/profile.jpg" alt="Tan Chun Hong" class="profile-img" />
+        <div class="intro-text">
+          <p>
+            Hello! I am a dedicated
+            <strong>Undergraduate Student</strong> currently pursuing my degree
+            at <strong>Universiti Malaysia Perlis (UniMAP)</strong>.
+          </p>
+          <p style="margin-top: 15px">
+            My university journey is a blend of technical academic rigor and a
+            passion for cultural heritage. I believe in continuous growth,
+            whether it's through mastering complex university coursework or
+            contributing to the community through traditional arts and
+            volunteering.
+          </p>
+        </div>
+      </div>
+
+      <h3>General Information</h3>
+      <table class="biodata-table">
+        <tr>
+          <th style="width: 35%">Category</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td><strong>Full Legal Name</strong></td>
+          <td>TAN CHUN HONG</td>
+        </tr>
+        <tr>
+          <td><strong>University</strong></td>
+          <td>Universiti Malaysia Perlis (UniMAP)</td>
+        </tr>
+        <tr>
+          <td><strong>Date of Birth</strong></td>
+          <td>September 13, 2005 (20 Years Old)</td>
+        </tr>
+        <tr>
+          <td><strong>Nationality</strong></td>
+          <td>Malaysian</td>
+        </tr>
+        <tr>
+          <td><strong>Current Location</strong></td>
+          <td>Perlis, Malaysia</td>
+        </tr>
+      </table>
+
+      <h3>Language Proficiency</h3>
+      <table class="biodata-table">
+        <tr>
+          <th style="width: 40%">Language</th>
+          <th>Proficiency Level</th>
+        </tr>
+        <tr>
+          <td>Mandarin</td>
+          <td style="color: #214b98; font-weight: bold">Native / Primary</td>
+        </tr>
+        <tr>
+          <td>Bahasa Melayu</td>
+          <td style="color: #214b98; font-weight: bold">
+            Professional Fluency
+          </td>
+        </tr>
+        <tr>
+          <td>English</td>
+          <td style="color: #214b98; font-weight: bold">
+            Communicative Proficiency
+          </td>
+        </tr>
+        <tr>
+          <td>Hokkien & Cantonese</td>
+          <td style="color: #214b98; font-weight: bold">Conversational</td>
+        </tr>
+      </table>
+
+      <h3>Interests & Pursuits</h3>
+      <ul class="styled-list">
+        <li>
+          <i
+            class="fa-solid fa-masks-theater"
+            style="color: #214b98; margin-top: 5px"
+          ></i>
+          <div>
+            <strong>Traditional Lion Dance:</strong>
+            Active participant in cultural preservation, fostering discipline,
+            teamwork, and physical endurance.
+          </div>
+        </li>
+        <li>
+          <i
+            class="fa-solid fa-kit-medical"
+            style="color: #214b98; margin-top: 5px"
+          ></i>
+          <div>
+            <strong>St. John Ambulans:</strong>
+            Committed to public safety and first aid service. Participated in
+            National Conventions to hone leadership skills.
+          </div>
+        </li>
+        <li>
+          <i
+            class="fa-solid fa-book-open-reader"
+            style="color: #214b98; margin-top: 5px"
+          ></i>
+          <div>
+            <strong>Community Tutoring:</strong>
+            Experienced Mathematics tutor, helping local children simplify
+            complex logic and fostering a love for learning.
+          </div>
+        </li>
+        <li>
+          <i
+            class="fa-solid fa-utensils"
+            style="color: #214b98; margin-top: 5px"
+          ></i>
+          <div>
+            <strong>Culinary Exploration:</strong>
+            A lifestyle enthusiast exploring regional delicacies, from Penang
+            street food to atmospheric Japanese Izakayas.
+          </div>
+        </li>
+      </ul>
+
+      <div
+        style="
+          text-align: center;
+          margin-top: 80px;
+          padding-top: 30px;
+          border-top: 1px dashed #cbd5e1;
+        "
+      >
+        <i
+          class="fa-solid fa-quote-left"
+          style="font-size: 30px; color: #214b98; margin-bottom: 15px"
+        ></i>
+        <p
+          style="
+            font-style: italic;
+            font-size: 22px;
+            font-family: &quot;Urbanist&quot;;
+            color: #1e293b;
+            font-weight: 600;
+          "
+        >
+          "Dedicated to community, driven by tradition."
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tan Chun Hong. Designed for SMT10503.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

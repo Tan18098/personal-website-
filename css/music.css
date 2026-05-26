@@ -1,0 +1,177 @@
+/* =========================================================
+   MUSIC 页面专属样式 (玻璃质感专辑卡片 & 音乐播放列表)
+========================================================= */
+
+.music-container {
+  max-width: 1100px;
+  margin: 80px auto 50px auto;
+  padding: 0 50px;
+  flex: 1;
+}
+
+.music-title {
+  font-family: "Urbanist", sans-serif;
+  font-size: 42px;
+  text-align: center;
+  color: #d81b60;
+  margin-bottom: 50px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* === 专辑卡片网格布局 === */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 35px;
+  padding-bottom: 50px;
+}
+
+/* === 毛玻璃质感专辑卡片 === */
+.album-card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  opacity: 0;
+  animation: slideInFade 1s ease-out forwards;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* 悬浮时的弹跳与发光效果 */
+.album-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid #d81b60;
+  box-shadow: 0 20px 40px rgba(216, 27, 96, 0.15);
+}
+
+/* === 专辑封面图片 === */
+.album-cover {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* 强制正方形 */
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease;
+}
+
+/* 鼠标悬浮时，图片在框内微微放大 */
+.album-card:hover .album-cover {
+  transform: scale(1.05);
+}
+
+/* 歌曲/专辑名称 */
+.album-card h3 {
+  color: #2a1b3d;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* 文字太长自动变成省略号 */
+}
+
+/* 歌手/艺术家名称 */
+.album-card p {
+  color: #d81b60;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* === 错开的动画延迟，让卡片一张张出现 === */
+.album-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.album-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.album-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.album-card:nth-child(4) {
+  animation-delay: 0.7s;
+}
+
+/* === 底部歌单列表区 (备用) === */
+.playlist-section {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dreams-container {
+  max-width: 95%;
+  margin: 80px auto 50px auto;
+  padding: 0 40px;
+  flex: 1;
+  width: 100%;
+}
+
+.dreams-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding-bottom: 50px;
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .dreams-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}
+
+.dream-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 50px 30px;
+  border-radius: 30px;
+  text-align: center;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  opacity: 0;
+  animation: slideUp 1s ease-out forwards;
+}
+
+.dream-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  background: rgba(255, 255, 255, 0.55);
+  border-color: #fbc2eb;
+  box-shadow:
+    0 20px 50px rgba(216, 27, 96, 0.2),
+    0 0 20px rgba(251, 194, 235, 0.5);
+}
+
+.dream-icon {
+  font-size: 50px;
+  color: #d81b60;
+  margin-bottom: 20px;
+  transition: 0.5s;
+}
+.dream-card:hover .dream-icon {
+  transform: scale(1.15);
+}
+.dream-card h3 {
+  color: #2a1b3d;
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+.dream-card p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 600;
+}

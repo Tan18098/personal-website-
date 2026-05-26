@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tan Chun Hong - Lifestyle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800;900&family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/lifestyle.css" />
+    <link rel="stylesheet" href="css/heading_and_global.css" />
+    <!--Header Style-->
+  </head>
+  <body>
+    <div class="top-bar">
+      <span>SMT10503: Web Design and Development</span>
+      <a href="https://github.com/Tan18098" target="_blank">My GitHub</a>
+    </div>
+
+    <header>
+      <div class="main-nav">
+        <div class="logo">
+          <a href="index.html">
+            <h1>CHUN <span>HONG</span></h1>
+          </a>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="lifestyle.html">LIFESTYLE</a></li>
+
+            <li class="dropdown">
+              <a href="idol.html"
+                >MY IDOL
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="idol.html?idol=kun">KUN (蔡徐坤)</a></li>
+                <li><a href="idol.html?idol=max">Max Verstappen</a></li>
+                <li><a href="idol.html?idol=marquez">Marc Márquez</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a href="music.html"
+                >MUSIC
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="music.html?video=sad">Sad Vibes</a></li>
+                <li><a href="music.html?video=energy">Energy Hype</a></li>
+                <li><a href="music.html?video=fav">My Favorites</a></li>
+              </ul>
+            </li>
+
+            <li><a href="future_goal.html">FUTURE GOAL</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="life-container">
+      <h2
+        class="life-title"
+        style="
+          text-align: center;
+          margin-bottom: 40px;
+          font-weight: 800;
+          color: #d81b60;
+        "
+      >
+        Beyond the Screen
+      </h2>
+
+      <div
+        class="life-grid"
+        style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px"
+      >
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-camera-retro life-icon"></i>
+            <h3>Digital Photography</h3>
+            <p style="margin-bottom: 20px">
+              Capturing the world through the lens of my mirrorless camera. I
+              enjoy exploring visual storytelling, experimenting with different
+              angles, and bringing moments to life through digital editing.
+              Photography is my way of finding beauty in the details.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_photo.jpg"
+              alt="Photography"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-motorcycle life-icon"></i>
+            <h3>Motorcycle & Mechanics</h3>
+            <p style="margin-bottom: 20px">
+              There is nothing quite like the freedom of the road. I am highly
+              interested in motorcycling and hands-on vehicle maintenance. From
+              routine check-ups to fixing parts, I love the mechanical side of
+              things.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_motor.jpg"
+              alt="Motorcycle"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-gamepad life-icon"></i>
+            <h3>Mobile Gaming</h3>
+            <p style="margin-bottom: 20px">
+              When it is time to unwind, I love diving into the world of
+              competitive mobile gaming. Titles like Honor of Kings and Mobile
+              Legends: Bang Bang (MLBB) are my absolute favorites for
+              experiencing high-speed thrills and strategic gameplay.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_game.jpg"
+              alt="Mobile Gaming"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-users life-icon"></i>
+            <h3>Friends & Social</h3>
+            <p style="margin-bottom: 20px">
+              Beyond the screen, I highly value connecting with my friends.
+              Whether we are teaming up for a virtual match, hanging out, or
+              sharing daily moments, building strong relationships and sharing
+              laughter is a huge part of my life.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_friends.jpg"
+              alt="Friends"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-map-location-dot life-icon"></i>
+            <h3>Travel & Exploration</h3>
+            <p style="margin-bottom: 20px">
+              Taking trips is my favorite way to refresh my mind. From enjoying
+              the breathtaking scenic views of Kundasang near Mount Kinabalu to
+              relaxing road trips between cities, every journey brings new
+              inspiration and a fresh perspective.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_travel.jpg"
+              alt="Travel"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+
+        <div
+          class="life-card"
+          style="
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+          "
+        >
+          <div>
+            <i class="fa-solid fa-utensils life-icon"></i>
+            <h3>Foodie Adventures</h3>
+            <p style="margin-bottom: 20px">
+              Good food is an absolute must. Whether it is gathering around a
+              vibrant Chinese hotpot with friends or discovering quick local
+              bites, exploring different flavors always brings me joy and a
+              sense of comfort.
+            </p>
+          </div>
+          <div
+            style="
+              width: 100%;
+              aspect-ratio: 16 / 9;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          >
+            <img
+              src="images/life_food.jpg"
+              alt="Foodie"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tan Chun Hong. Designed for SMT10503.</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

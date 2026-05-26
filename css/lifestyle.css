@@ -1,0 +1,50 @@
+.life-container {
+  max-width: 100%;
+  margin: 80px auto 50px auto;
+  padding: 0 50px;
+  flex: 1;
+}
+
+.life-title {
+  font-family: "Urbanist", sans-serif;
+  font-size: 42px;
+  text-align: center;
+  color: #d81b60;
+  margin-bottom: 50px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.life-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: stretch;
+  gap: 30px;
+  padding-bottom: 50px;
+}
+
+.life-card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 40px 35px;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  opacity: 0;
+  animation: slideInFade 1s ease-out forwards;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 280px;
+  overflow: hidden;
+}
+
+.life-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid #d81b60;
+  box-shadow: 0 20px 45px rgba(216, 27, 96, 0.15);
+}

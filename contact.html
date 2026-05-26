@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tan Chun Hong - Contact</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/heading_and_global.css" />
+    <!--Header Style-->
+  </head>
+  <body>
+    <div class="top-bar">
+      <span>SMT10503: Web Design and Development</span>
+      <a href="https://github.com/Tan18098" target="_blank">My GitHub</a>
+    </div>
+
+    <header>
+      <div class="main-nav">
+        <div class="logo">
+          <a href="index.html">
+            <h1>CHUN <span>HONG</span></h1>
+          </a>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="lifestyle.html">LIFESTYLE</a></li>
+
+            <li class="dropdown">
+              <a href="idol.html"
+                >MY IDOL
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="idol.html?idol=kun">KUN (蔡徐坤)</a></li>
+                <li><a href="idol.html?idol=max">Max Verstappen</a></li>
+                <li><a href="idol.html?idol=marquez">Marc Márquez</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a href="music.html"
+                >MUSIC
+                <i
+                  class="fa-solid fa-caret-down"
+                  style="font-size: 12px; margin-left: 4px"
+                ></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="music.html?video=sad">Sad Vibes</a></li>
+                <li><a href="music.html?video=energy">Energy Hype</a></li>
+                <li><a href="music.html?video=fav">My Favorites</a></li>
+              </ul>
+            </li>
+
+            <li><a href="future_goal.html">FUTURE GOAL</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h2>Get In Touch</h2>
+      <p style="margin-bottom: 30px; color: #64748b">
+        Have a question about my projects or want to collaborate? Feel free to
+        drop a message!
+      </p>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+
+          <ul class="styled-list">
+            <li><strong>Email:</strong> tanchunhong18098@gmail.com</li>
+            <li>
+              <strong>Location:</strong> Kampus UniCITI Alam, Sungai Chuchuh,
+              02100, Padang Besar,Perlis, Malaysia
+            </li>
+            <li>
+              <strong>Institution:</strong> Universiti Malaysia Perlis (UniMAP)
+            </li>
+          </ul>
+
+          <h3 style="margin-top: 30px">Follow Me</h3>
+
+          <div class="social-icons">
+            <a
+              href="https://www.instagram.com/ch050913?igsh=ZWNoOHE4YWNtYWZv"
+              target="_blank"
+              class="icon-ig"
+              title="Instagram"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a
+              href="https://www.facebook.com/share/1Edg4BFKDP/"
+              target="_blank"
+              class="icon-fb"
+              title="Facebook"
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@ch_18098?_r=1&_t=ZS-96MzTWgzNoW"
+              target="_blank"
+              class="icon-tiktok"
+              title="TikTok"
+            >
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+            <a
+              href="https://youtube.com/@tanchunhong3988?si=ZQia3RfAt8ccuP1S"
+              target="_blank"
+              class="icon-yt"
+              title="YouTube"
+            >
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a
+              href="https://www.reddit.com/u/tan18098/s/QbizzyXOgb"
+              target="_blank"
+              class="icon-reddit"
+              title="Reddit"
+            >
+              <i class="fa-brands fa-reddit"></i>
+            </a>
+
+            <a
+              href="https://www.threads.net/@ch050913"
+              target="_blank"
+              class="icon-threads"
+              title="Threads"
+            >
+              <i class="fa-brands fa-threads"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g., John Doe"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="e.g., john@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Tan Chun Hong. Designed for SMT10503.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.contact-info {
+  background-color: #f8fafc;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #214b98;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #214b98;
+  box-shadow: 0 0 5px rgba(33, 75, 152, 0.2);
+}
+
+.btn-submit {
+  background-color: #214b98;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+}
+.btn-submit:hover {
+  background-color: #1a3b7c;
+}
+
+@media (max-width: 768px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 社交媒体图标 */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background-color: #e2e8f0;
+  color: #333;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icons a.icon-ig:hover {
+  background: linear-gradient(
+    45deg,
+    #f09433 0%,
+    #e6683c 25%,
+    #dc2743 50%,
+    #cc2366 75%,
+    #bc1888 100%
+  );
+  color: white;
+}
+.social-icons a.icon-fb:hover {
+  background-color: #1877f2;
+  color: white;
+}
+.social-icons a.icon-tiktok:hover {
+  background-color: #000000;
+  color: white;
+  text-shadow:
+    2px 2px 0 #ff0050,
+    -2px -2px 0 #00f2fe;
+}
+.social-icons a.icon-yt:hover {
+  background-color: #ff0000;
+  color: white;
+}
+.social-icons a.icon-reddit:hover {
+  background-color: #ff4500;
+  color: white;
+}
+.social-icons a.icon-threads:hover {
+  background-color: #000000;
+  color: white;
+}

@@ -1,0 +1,110 @@
+.experience-container {
+  max-width: 100%;
+  margin: 50px auto;
+  padding: 0 50px;
+  flex: 1;
+}
+
+.experience-title {
+  font-family: "Urbanist", sans-serif;
+  font-size: 42px;
+  text-align: center;
+  color: #d81b60;
+  margin-bottom: 50px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+  padding-bottom: 50px;
+}
+
+.exp-card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  opacity: 0;
+  animation: slideInFade 1s ease-out forwards;
+  position: relative;
+  overflow: hidden;
+}
+
+.exp-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid #d81b60;
+  box-shadow: 0 20px 45px rgba(216, 27, 96, 0.15);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.exp-role {
+  color: #d81b60;
+  font-size: 26px;
+  font-weight: 800;
+  font-family: "Urbanist", sans-serif;
+}
+.exp-date {
+  background: #2d2d30;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: "Urbanist", sans-serif;
+}
+.exp-org {
+  color: #214b98;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-family: "Urbanist", sans-serif;
+}
+.exp-desc {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+}
+
+.exp-icon {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  font-size: 100px;
+  color: #d81b60;
+  opacity: 0.05;
+  transform: rotate(-15deg);
+  transition: all 0.4s ease;
+}
+
+.exp-card:hover .exp-icon {
+  opacity: 0.15;
+  transform: rotate(0deg) scale(1.1);
+}
+
+.exp-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.exp-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.exp-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.exp-card:nth-child(4) {
+  animation-delay: 0.7s;
+}
